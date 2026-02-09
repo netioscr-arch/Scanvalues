@@ -1,0 +1,7 @@
+{
+  "name": "ScanValue Pro",
+  "description": "Una aplicación impulsada por IA para digitalizar y automatizar la gestión de vales físicos extrayendo datos de imágenes, eliminando la entrada manual y asegurando la integridad de los datos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
